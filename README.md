@@ -19,7 +19,7 @@ Central place for **security automation** and **supply-chain checks** for the [I
 
 | Workflow | Role |
 |----------|------|
-| [Gitleaks](.github/workflows/gitleaks.yml) | Scans full git history and tree for accidental secrets (API keys, tokens, PEMs). Fails the job if any are found. |
+| [Gitleaks](.github/workflows/gitleaks.yml) | Installs the [open-source Gitleaks CLI](https://github.com/gitleaks/gitleaks) and scans full git history and the tree for accidental secrets. (The `gitleaks/gitleaks-action` wrapper is not used: it [requires a commercial license](https://github.com/gitleaks/gitleaks-action) for organization-owned repositories.) |
 | [Dependency review](.github/workflows/dependency-review.yml) | On pull requests from branches in this repo, compares `base` and `head` and flags new vulnerable dependencies. |
 | [OpenSSF Scorecard](.github/workflows/scorecard.yml) | Weekly and on push: repository security posture; uploads SARIF to the Security tab. |
 | [Trivy](.github/workflows/trivy.yml) | Filesystem scan for misconfigurations and embedded secrets; SARIF upload on the default branch where applicable. |
