@@ -1,0 +1,1334 @@
+{
+  "meta": {
+    "organization": "InquiryInstitute",
+    "generatedAt": "2026-04-23T06:45:07.898998+00:00",
+    "count": 132,
+    "byVisibility": {
+      "PUBLIC": 57,
+      "PRIVATE": 75
+    },
+    "archived": 0
+  },
+  "repositories": [
+    {
+      "description": "Agora: Castalia executable marketing platform \u2014 worlds, evidence, plans, lineage",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "agora",
+      "pushedAt": "2026-04-04T04:07:09Z",
+      "updatedAt": "2026-04-04T04:07:14Z",
+      "url": "https://github.com/InquiryInstitute/agora",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "MSAI Medical Visualization AI \u2014 Jupyter Book courses (GitHub Pages)",
+      "homepageUrl": "https://inquiryinstitute.github.io/ai_medical_imaging/",
+      "isArchived": false,
+      "name": "ai_medical_imaging",
+      "pushedAt": "2026-04-15T21:20:50Z",
+      "updatedAt": "2026-04-15T21:22:02Z",
+      "url": "https://github.com/InquiryInstitute/ai_medical_imaging",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "SAMWISE tutorial: teaching the AIMA textbook",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima",
+      "pushedAt": "2026-04-20T21:11:27Z",
+      "updatedAt": "2026-04-20T21:11:31Z",
+      "url": "https://github.com/InquiryInstitute/aima",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-assignment-starter",
+      "pushedAt": "2026-02-26T21:01:23Z",
+      "updatedAt": "2026-02-26T21:01:30Z",
+      "url": "https://github.com/InquiryInstitute/aima-assignment-starter",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: basic",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-basic",
+      "pushedAt": "2026-04-07T20:33:33Z",
+      "updatedAt": "2026-04-07T20:33:40Z",
+      "url": "https://github.com/InquiryInstitute/aima-basic",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: beatrice",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-beatrice",
+      "pushedAt": "2026-04-07T19:47:44Z",
+      "updatedAt": "2026-04-07T19:47:48Z",
+      "url": "https://github.com/InquiryInstitute/aima-beatrice",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: codespace",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-codespace",
+      "pushedAt": "2026-04-07T19:46:14Z",
+      "updatedAt": "2026-04-07T19:46:19Z",
+      "url": "https://github.com/InquiryInstitute/aima-codespace",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: delivery",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-delivery",
+      "pushedAt": "2026-04-07T19:32:42Z",
+      "updatedAt": "2026-04-07T19:32:47Z",
+      "url": "https://github.com/InquiryInstitute/aima-delivery",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: dialogic",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-dialogic",
+      "pushedAt": "2026-04-07T19:44:34Z",
+      "updatedAt": "2026-04-07T19:44:38Z",
+      "url": "https://github.com/InquiryInstitute/aima-dialogic",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-exercise-forms",
+      "pushedAt": "2026-03-01T22:12:30Z",
+      "updatedAt": "2026-03-01T22:12:32Z",
+      "url": "https://github.com/InquiryInstitute/aima-exercise-forms",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-exercises-starter",
+      "pushedAt": "2026-02-26T18:31:27Z",
+      "updatedAt": "2026-02-26T18:31:31Z",
+      "url": "https://github.com/InquiryInstitute/aima-exercises-starter",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-python-starter",
+      "pushedAt": "2026-02-26T18:31:26Z",
+      "updatedAt": "2026-02-26T18:31:30Z",
+      "url": "https://github.com/InquiryInstitute/aima-python-starter",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIN 2001 myst-imscc variant: samwise",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-samwise",
+      "pushedAt": "2026-04-07T19:48:55Z",
+      "updatedAt": "2026-04-07T19:49:01Z",
+      "url": "https://github.com/InquiryInstitute/aima-samwise",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AIMA student workspace: chapter exercises and GitHub Codespaces",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "aima-student",
+      "pushedAt": "2026-04-14T15:46:45Z",
+      "updatedAt": "2026-04-14T15:46:49Z",
+      "url": "https://github.com/InquiryInstitute/aima-student",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "ains-6001-foundations-of-artificial-intelligence",
+      "pushedAt": "2026-04-01T04:10:00Z",
+      "updatedAt": "2026-04-01T04:10:03Z",
+      "url": "https://github.com/InquiryInstitute/ains-6001-foundations-of-artificial-intelligence",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "AIPA",
+      "pushedAt": "2026-03-23T03:04:23Z",
+      "updatedAt": "2026-03-23T03:03:42Z",
+      "url": "https://github.com/InquiryInstitute/AIPA",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "apocalypso",
+      "pushedAt": "2026-04-23T06:32:32Z",
+      "updatedAt": "2026-04-23T06:32:36Z",
+      "url": "https://github.com/InquiryInstitute/apocalypso",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "arbor",
+      "pushedAt": "2026-02-06T16:29:12Z",
+      "updatedAt": "2026-02-09T04:22:14Z",
+      "url": "https://github.com/InquiryInstitute/arbor",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier",
+      "pushedAt": "2026-02-08T19:06:26Z",
+      "updatedAt": "2026-02-09T04:22:15Z",
+      "url": "https://github.com/InquiryInstitute/atelier",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "\u00c6gis \u2014 An Atelier Instrument for Attentive Learning. Stewarded by a.Weil, Faculty of Attention & Moral Perception.",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-aegis",
+      "pushedAt": "2026-02-08T20:31:57Z",
+      "updatedAt": "2026-02-09T04:22:15Z",
+      "url": "https://github.com/InquiryInstitute/atelier-aegis",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Atma Ambisonic",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-atma-ambisonic",
+      "pushedAt": "2026-02-06T16:29:14Z",
+      "updatedAt": "2026-02-09T04:22:16Z",
+      "url": "https://github.com/InquiryInstitute/atelier-atma-ambisonic",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "A Fangshi Instrument for Spatial, Environmental, and Infrastructural Inquiry",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-fengshui",
+      "pushedAt": "2026-02-06T16:29:16Z",
+      "updatedAt": "2026-02-09T04:22:17Z",
+      "url": "https://github.com/InquiryInstitute/atelier-fengshui",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Hitchhiker's Guide",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-hitchhikers-guide",
+      "pushedAt": "2026-02-06T16:29:18Z",
+      "updatedAt": "2026-02-09T04:22:18Z",
+      "url": "https://github.com/InquiryInstitute/atelier-hitchhikers-guide",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Lumen on iPhone",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-lumen-iphone",
+      "pushedAt": "2026-02-06T16:29:20Z",
+      "updatedAt": "2026-02-09T04:22:19Z",
+      "url": "https://github.com/InquiryInstitute/atelier-lumen-iphone",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Development MCP Tools",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-mcp-tools",
+      "pushedAt": "2026-02-06T16:29:22Z",
+      "updatedAt": "2026-02-09T04:22:20Z",
+      "url": "https://github.com/InquiryInstitute/atelier-mcp-tools",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "OpenSCAD Playground",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-openscad-playground",
+      "pushedAt": "2026-02-06T16:29:24Z",
+      "updatedAt": "2026-02-09T04:22:21Z",
+      "url": "https://github.com/InquiryInstitute/atelier-openscad-playground",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Persona Reliquary",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atelier-persona-reliquary",
+      "pushedAt": "2026-02-06T16:29:26Z",
+      "updatedAt": "2026-02-09T04:22:22Z",
+      "url": "https://github.com/InquiryInstitute/atelier-persona-reliquary",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "\u00c6gis \u2014 instrument for attentive learning (ages 0-7)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atlas",
+      "pushedAt": "2026-04-16T22:22:45Z",
+      "updatedAt": "2026-04-16T22:22:50Z",
+      "url": "https://github.com/InquiryInstitute/atlas",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Atrium",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "atrium",
+      "pushedAt": "2026-02-09T17:16:57Z",
+      "updatedAt": "2026-02-09T17:17:01Z",
+      "url": "https://github.com/InquiryInstitute/atrium",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Digital library system for Inquiry Institute featuring Project Gutenberg books, organized by Dewey Decimal system",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "bibliotech",
+      "pushedAt": "2026-04-21T18:42:43Z",
+      "updatedAt": "2026-04-21T18:42:47Z",
+      "url": "https://github.com/InquiryInstitute/bibliotech",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Book Club platform for Inquiry Institute - topical reading groups hosted by faculty in Matrix rooms",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "bookclub",
+      "pushedAt": "2026-04-10T14:59:36Z",
+      "updatedAt": "2026-04-10T14:59:41Z",
+      "url": "https://github.com/InquiryInstitute/bookclub",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "CalDAV/CardDAV server for Inquiry Institute (Radicale on Fly.io)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "cal.inquiry.institute",
+      "pushedAt": "2026-02-12T01:59:33Z",
+      "updatedAt": "2026-02-12T01:59:37Z",
+      "url": "https://github.com/InquiryInstitute/cal.inquiry.institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "iNQ Cards \u2014 pre-linguistic, non-directive inquiry objects for sustained attention and encounter. Inquiry Institute.",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "cards",
+      "pushedAt": "2026-03-13T23:02:48Z",
+      "updatedAt": "2026-03-13T23:02:52Z",
+      "url": "https://github.com/InquiryInstitute/cards",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "carillon",
+      "pushedAt": "2026-02-06T16:29:32Z",
+      "updatedAt": "2026-02-09T04:22:27Z",
+      "url": "https://github.com/InquiryInstitute/carillon",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Source drafts for Castalia Digest \u2014 The Inquirer and Castalian affairs.",
+      "homepageUrl": "https://castalia.institute/",
+      "isArchived": false,
+      "name": "castalia-digest",
+      "pushedAt": "2026-04-14T22:22:00Z",
+      "updatedAt": "2026-04-14T22:22:05Z",
+      "url": "https://github.com/InquiryInstitute/castalia-digest",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Castalia Foundation (501c3) \u2014 castalia.foundation",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "castalia-foundation",
+      "pushedAt": "2026-03-29T21:25:41Z",
+      "updatedAt": "2026-03-29T21:25:45Z",
+      "url": "https://github.com/InquiryInstitute/castalia-foundation",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "https://inquiryinstitute.github.io/castalia-marketing-slides/",
+      "isArchived": false,
+      "name": "castalia-marketing-slides",
+      "pushedAt": "2026-03-13T01:53:37Z",
+      "updatedAt": "2026-03-13T01:53:41Z",
+      "url": "https://github.com/InquiryInstitute/castalia-marketing-slides",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Castalia Web Platform: shared header/footer, design tokens, route visibility, InquiryInstitute registry tooling",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "castalia-platform",
+      "pushedAt": "2026-03-29T19:37:33Z",
+      "updatedAt": "2026-03-29T19:37:36Z",
+      "url": "https://github.com/InquiryInstitute/castalia-platform",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "chat",
+      "pushedAt": "2026-03-31T02:58:08Z",
+      "updatedAt": "2026-03-31T02:58:11Z",
+      "url": "https://github.com/InquiryInstitute/chat",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "classroom-mcp",
+      "pushedAt": "2026-02-27T17:50:16Z",
+      "updatedAt": "2026-02-27T17:50:20Z",
+      "url": "https://github.com/InquiryInstitute/classroom-mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Ghost CMS installation for commonplace.inquiry.institute",
+      "homepageUrl": "https://commonplace.castalia.institute/",
+      "isArchived": false,
+      "name": "commonplace",
+      "pushedAt": "2026-03-15T03:37:07Z",
+      "updatedAt": "2026-03-15T03:37:10Z",
+      "url": "https://github.com/InquiryInstitute/commonplace",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "WordPress plugin for Inquiry Institute Commonplace system",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "commonplace-plugin",
+      "pushedAt": "2026-02-06T16:29:38Z",
+      "updatedAt": "2026-02-06T16:29:42Z",
+      "url": "https://github.com/InquiryInstitute/commonplace-plugin",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "coqui-tts-service",
+      "pushedAt": "2026-02-06T16:29:43Z",
+      "updatedAt": "2026-02-09T04:22:30Z",
+      "url": "https://github.com/InquiryInstitute/coqui-tts-service",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "More Human Than Human - Season 2: Capstone",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "course-mhh-cells-interlinked",
+      "pushedAt": "2026-02-06T16:29:48Z",
+      "updatedAt": "2026-02-09T04:22:30Z",
+      "url": "https://github.com/InquiryInstitute/course-mhh-cells-interlinked",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "More Human Than Human - Arc Overview and Core Resources",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "course-mhh-core",
+      "pushedAt": "2026-03-07T05:21:06Z",
+      "updatedAt": "2026-03-07T05:21:09Z",
+      "url": "https://github.com/InquiryInstitute/course-mhh-core",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "More Human Than Human - Season 0: Electric Sheep",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "course-mhh-electric-sheep",
+      "pushedAt": "2026-02-06T16:39:24Z",
+      "updatedAt": "2026-02-09T04:22:32Z",
+      "url": "https://github.com/InquiryInstitute/course-mhh-electric-sheep",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "More Human Than Human - Season 1: Voight-Kampff",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "course-mhh-voight-kampff",
+      "pushedAt": "2026-02-06T16:39:34Z",
+      "updatedAt": "2026-02-09T04:22:32Z",
+      "url": "https://github.com/InquiryInstitute/course-mhh-voight-kampff",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "course-mhh-voight-kampff-starter",
+      "pushedAt": "2026-02-06T16:39:26Z",
+      "updatedAt": "2026-02-09T04:22:34Z",
+      "url": "https://github.com/InquiryInstitute/course-mhh-voight-kampff-starter",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "cup",
+      "pushedAt": "2026-02-09T12:13:00Z",
+      "updatedAt": "2026-02-09T12:13:04Z",
+      "url": "https://github.com/InquiryInstitute/cup",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "dante-longfellow-blake",
+      "pushedAt": "2026-02-06T16:39:37Z",
+      "updatedAt": "2026-02-06T16:39:52Z",
+      "url": "https://github.com/InquiryInstitute/dante-longfellow-blake",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "dcio",
+      "pushedAt": "2026-03-29T21:44:32Z",
+      "updatedAt": "2026-03-29T21:44:39Z",
+      "url": "https://github.com/InquiryInstitute/dcio",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Technology for transcribing educational videos, extracting visual aids, and representing material with a.Faculty to facilitate interactive questions during lectures via Matrix chat",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "dialogic",
+      "pushedAt": "2026-03-16T23:58:16Z",
+      "updatedAt": "2026-03-16T23:58:19Z",
+      "url": "https://github.com/InquiryInstitute/dialogic",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "One Constraint to Bind Them: A Diophantine Lens on a Combinatorial Artifact",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "diophantine",
+      "pushedAt": "2026-02-06T16:39:44Z",
+      "updatedAt": "2026-02-09T04:22:36Z",
+      "url": "https://github.com/InquiryInstitute/diophantine",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Board of Directors for the Inquiry Institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "directors",
+      "pushedAt": "2026-02-06T16:39:47Z",
+      "updatedAt": "2026-02-09T04:22:36Z",
+      "url": "https://github.com/InquiryInstitute/directors",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Commonplace: Digital Scholarly Library & Publication System (Directus + Supabase)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "directus",
+      "pushedAt": "2026-02-06T16:39:49Z",
+      "updatedAt": "2026-02-09T04:22:38Z",
+      "url": "https://github.com/InquiryInstitute/directus",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Explore using D&D to train AI World Models",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "dungeon",
+      "pushedAt": "2026-03-18T02:25:47Z",
+      "updatedAt": "2026-03-18T02:25:50Z",
+      "url": "https://github.com/InquiryInstitute/dungeon",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Element Web deployment for Inquiry Institute - Matrix chat client",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "element",
+      "pushedAt": "2026-02-06T16:39:51Z",
+      "updatedAt": "2026-02-09T04:22:39Z",
+      "url": "https://github.com/InquiryInstitute/element",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "The Encyclop\u00e6dia \u2014 A seasonal, multi-volume publication by the Inquiry Institute",
+      "homepageUrl": "https://cyc.inquiry.institute",
+      "isArchived": false,
+      "name": "encyclopaedia",
+      "pushedAt": "2026-04-16T22:11:51Z",
+      "updatedAt": "2026-04-16T22:11:54Z",
+      "url": "https://github.com/InquiryInstitute/encyclopaedia",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Project F451: AI agents that embody entire books. Inspired by Fahrenheit 451. A Castalia Institute experiment.",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "f451",
+      "pushedAt": "2026-03-15T13:34:12Z",
+      "updatedAt": "2026-03-15T13:34:15Z",
+      "url": "https://github.com/InquiryInstitute/f451",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "faculty",
+      "pushedAt": "2026-04-23T01:38:27Z",
+      "updatedAt": "2026-04-23T01:38:31Z",
+      "url": "https://github.com/InquiryInstitute/faculty",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "faculty-appservice",
+      "pushedAt": "2026-02-09T15:51:44Z",
+      "updatedAt": "2026-02-09T15:51:52Z",
+      "url": "https://github.com/InquiryInstitute/faculty-appservice",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "forum",
+      "pushedAt": "2026-02-06T16:39:56Z",
+      "updatedAt": "2026-02-09T04:22:40Z",
+      "url": "https://github.com/InquiryInstitute/forum",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "game.inquiry.institute \u2014 Inquiry Cup",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "game",
+      "pushedAt": "2026-03-15T03:36:12Z",
+      "updatedAt": "2026-03-15T03:36:16Z",
+      "url": "https://github.com/InquiryInstitute/game",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Garage workshop build (layout, zones). Curriculum: https://inqshop.castalia.institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "garage",
+      "pushedAt": "2026-04-21T20:18:35Z",
+      "updatedAt": "2026-04-21T20:18:40Z",
+      "url": "https://github.com/InquiryInstitute/garage",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "MCP server for GitHub Classroom REST API and org repo helpers",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "gh-classroom-mcp",
+      "pushedAt": "2026-04-14T14:51:49Z",
+      "updatedAt": "2026-04-14T14:51:54Z",
+      "url": "https://github.com/InquiryInstitute/gh-classroom-mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "h2g",
+      "pushedAt": "2026-02-06T16:39:58Z",
+      "updatedAt": "2026-02-09T04:22:41Z",
+      "url": "https://github.com/InquiryInstitute/h2g",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "handbook",
+      "pushedAt": "2026-02-16T04:11:16Z",
+      "updatedAt": "2026-02-16T04:11:19Z",
+      "url": "https://github.com/InquiryInstitute/handbook",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Homeschool learning platform \u2014 Montessori & Waldorf/Steiner day-to-day lesson plans with microcredentials, maieutic mentorship, and the \u00c6gis attention platform",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "homeschool",
+      "pushedAt": "2026-02-06T20:58:31Z",
+      "updatedAt": "2026-02-09T04:22:45Z",
+      "url": "https://github.com/InquiryInstitute/homeschool",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "ii",
+      "pushedAt": "2026-02-06T16:40:03Z",
+      "updatedAt": "2026-02-06T16:40:07Z",
+      "url": "https://github.com/InquiryInstitute/ii",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "MCP tools for Inquiry Institute (custodian boardroom, run SQL migration, etc.)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "ii-mcp",
+      "pushedAt": "2026-02-20T08:24:10Z",
+      "updatedAt": "2026-02-20T08:33:32Z",
+      "url": "https://github.com/InquiryInstitute/ii-mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "imscc-moodle",
+      "pushedAt": "2026-04-07T17:13:33Z",
+      "updatedAt": "2026-04-07T17:13:42Z",
+      "url": "https://github.com/InquiryInstitute/imscc-moodle",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "IMS Common Cartridge to static GitHub Pages (JavaScript library + CLI)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "imscc-pages",
+      "pushedAt": "2026-04-07T14:54:08Z",
+      "updatedAt": "2026-04-07T14:54:23Z",
+      "url": "https://github.com/InquiryInstitute/imscc-pages",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Moodle local plugin: REST multipart import for IMS CC / Moodle backup into a course",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "imscc-rest",
+      "pushedAt": "2026-04-07T20:05:58Z",
+      "updatedAt": "2026-04-07T20:06:07Z",
+      "url": "https://github.com/InquiryInstitute/imscc-rest",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "MCP server: build Common Cartridge (.imscc) via canvas_cc",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "imscc_mcp",
+      "pushedAt": "2026-03-20T01:55:02Z",
+      "updatedAt": "2026-03-20T01:55:05Z",
+      "url": "https://github.com/InquiryInstitute/imscc_mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "JSON templates for Canvas Common Cartridge builds (imscc_mcp)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "imscc_template",
+      "pushedAt": "2026-03-21T00:23:08Z",
+      "updatedAt": "2026-03-21T00:23:12Z",
+      "url": "https://github.com/InquiryInstitute/imscc_template",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "iNQ",
+      "pushedAt": "2026-02-06T16:40:10Z",
+      "updatedAt": "2026-02-06T16:40:20Z",
+      "url": "https://github.com/InquiryInstitute/iNQ",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "iNQ-a.shelley-living-mind",
+      "pushedAt": "2026-03-29T21:23:56Z",
+      "updatedAt": "2026-03-29T21:24:00Z",
+      "url": "https://github.com/InquiryInstitute/iNQ-a.shelley-living-mind",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Castalia iNQshop \u2014 garage makerspace concept site (GitHub Pages)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "inqshop",
+      "pushedAt": "2026-04-21T20:18:36Z",
+      "updatedAt": "2026-04-21T20:18:39Z",
+      "url": "https://github.com/InquiryInstitute/inqshop",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "iNQspace: GitHub Classroom-style platform for academic course management",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "inqspace",
+      "pushedAt": "2026-03-23T03:42:57Z",
+      "updatedAt": "2026-03-23T03:43:00Z",
+      "url": "https://github.com/InquiryInstitute/inqspace",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Static archive for The Inquirer magazine",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "inquirer",
+      "pushedAt": "2026-04-18T09:27:14Z",
+      "updatedAt": "2026-04-18T09:27:18Z",
+      "url": "https://github.com/InquiryInstitute/inquirer",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "inquiro",
+      "pushedAt": "2026-02-06T16:40:19Z",
+      "updatedAt": "2026-02-06T16:40:23Z",
+      "url": "https://github.com/InquiryInstitute/inquiro",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "Inquiry.Institute",
+      "pushedAt": "2026-04-21T17:37:36Z",
+      "updatedAt": "2026-04-21T16:17:53Z",
+      "url": "https://github.com/InquiryInstitute/Inquiry.Institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "InquiryDAO",
+      "pushedAt": "2025-11-07T01:39:48Z",
+      "updatedAt": "2025-11-07T01:39:49Z",
+      "url": "https://github.com/InquiryInstitute/InquiryDAO",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Corporate documents, charter, and official Institute records",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "InquiryInstitute",
+      "pushedAt": "2026-02-06T16:40:33Z",
+      "updatedAt": "2026-02-09T04:22:46Z",
+      "url": "https://github.com/InquiryInstitute/InquiryInstitute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Lecture 03: Solving Problems by Searching - Coding Assignment",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "lecture-03-search-assignment",
+      "pushedAt": "2026-02-28T06:36:51Z",
+      "updatedAt": "2026-02-28T06:36:54Z",
+      "url": "https://github.com/InquiryInstitute/lecture-03-search-assignment",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "LibreChat as frontend for Matrix rooms \u2014 multiple agents can speak",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "librechat-matrix",
+      "pushedAt": "2026-02-23T15:53:20Z",
+      "updatedAt": "2026-02-23T15:53:24Z",
+      "url": "https://github.com/InquiryInstitute/librechat-matrix",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Moodle on GCP e2-micro for lms.castalia.institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "lms",
+      "pushedAt": "2026-04-07T16:48:15Z",
+      "updatedAt": "2026-04-07T16:48:24Z",
+      "url": "https://github.com/InquiryInstitute/lms",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Lyceum - A repository for the Inquiry Institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "Lyceum",
+      "pushedAt": "2026-03-31T03:31:02Z",
+      "updatedAt": "2026-03-31T03:31:06Z",
+      "url": "https://github.com/InquiryInstitute/Lyceum",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Castalia Mag.AI-M: Magister of Artificial Intelligence in Marketing",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "MagAI-Marketing",
+      "pushedAt": "2026-03-29T21:22:32Z",
+      "updatedAt": "2026-03-29T21:22:36Z",
+      "url": "https://github.com/InquiryInstitute/MagAI-Marketing",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Castalia Institute \u2014 Mag.AI-Science (MyST hub + per-course books)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "MagAI-Science",
+      "pushedAt": "2026-03-24T22:01:29Z",
+      "updatedAt": "2026-03-24T22:01:33Z",
+      "url": "https://github.com/InquiryInstitute/MagAI-Science",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "The Magisterium \u2014 Artifact-based credentialing system for the Castalia Institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "magisterium",
+      "pushedAt": "2026-03-29T19:37:33Z",
+      "updatedAt": "2026-03-29T19:37:36Z",
+      "url": "https://github.com/InquiryInstitute/magisterium",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "WorkAdventure maps for Inquiry Institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "maps",
+      "pushedAt": "2026-03-14T04:25:28Z",
+      "updatedAt": "2026-03-14T04:25:32Z",
+      "url": "https://github.com/InquiryInstitute/maps",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "martech",
+      "pushedAt": "2026-03-26T03:54:03Z",
+      "updatedAt": "2026-03-26T03:54:07Z",
+      "url": "https://github.com/InquiryInstitute/martech",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Forkable OSS martech baseline: Docker Compose (Postgres, Redis, Umami, Ollama, LiteLLM, n8n)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "martools",
+      "pushedAt": "2026-03-26T02:51:36Z",
+      "updatedAt": "2026-03-26T02:51:39Z",
+      "url": "https://github.com/InquiryInstitute/martools",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "math",
+      "pushedAt": "2026-02-06T16:40:40Z",
+      "updatedAt": "2026-02-09T04:22:48Z",
+      "url": "https://github.com/InquiryInstitute/math",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Inquiry Institute Matrix homeserver: Synapse, GCP scripts, board bots",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "matrix",
+      "pushedAt": "2026-04-21T04:01:50Z",
+      "updatedAt": "2026-04-21T04:01:53Z",
+      "url": "https://github.com/InquiryInstitute/matrix",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Investigating the Value of MBTI in Prompt Engineering for Faculty Agent Accuracy",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "mbti-faculty-voice-research",
+      "pushedAt": "2026-02-06T16:40:42Z",
+      "updatedAt": "2026-02-09T04:22:49Z",
+      "url": "https://github.com/InquiryInstitute/mbti-faculty-voice-research",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "monastory",
+      "pushedAt": "2026-02-28T01:48:36Z",
+      "updatedAt": "2026-02-28T01:48:40Z",
+      "url": "https://github.com/InquiryInstitute/monastory",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "MCP server for Moodle: courses + optional IMS CC import",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "moodle-mcp",
+      "pushedAt": "2026-04-07T19:41:45Z",
+      "updatedAt": "2026-04-07T19:41:50Z",
+      "url": "https://github.com/InquiryInstitute/moodle-mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "msai-legal",
+      "pushedAt": "2026-04-16T20:17:54Z",
+      "updatedAt": "2026-04-16T20:17:57Z",
+      "url": "https://github.com/InquiryInstitute/msai-legal",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Music room components with Matrix chat, musical notation editor, and piano keyboard",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "music",
+      "pushedAt": "2026-02-06T16:40:44Z",
+      "updatedAt": "2026-02-09T04:22:49Z",
+      "url": "https://github.com/InquiryInstitute/music",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "MyST to IMS Common Cartridge, Jupyter Book, and GitHub Pages; variant course repos",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "myst-imscc",
+      "pushedAt": "2026-04-07T20:31:40Z",
+      "updatedAt": "2026-04-07T20:31:49Z",
+      "url": "https://github.com/InquiryInstitute/myst-imscc",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "AI-powered news aggregator for the Inquiry Institute - curated news and insights for critical thinking",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "news",
+      "pushedAt": "2026-03-04T16:19:32Z",
+      "updatedAt": "2026-03-04T16:22:17Z",
+      "url": "https://github.com/InquiryInstitute/news",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Faculty Persona Definition & Ritual Evolution System",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "persona",
+      "pushedAt": "2026-02-06T16:40:46Z",
+      "updatedAt": "2026-02-09T04:22:51Z",
+      "url": "https://github.com/InquiryInstitute/persona",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Personal AI deployment for Codespaces and Google Cloud Run",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "PersonAI",
+      "pushedAt": "2026-03-05T04:08:52Z",
+      "updatedAt": "2026-03-05T04:08:55Z",
+      "url": "https://github.com/InquiryInstitute/PersonAI",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Phaser.js + Tiled application for Inquiry Institute grounds with avatar movement and NPC faculty chat",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "phaser",
+      "pushedAt": "2026-02-06T16:40:48Z",
+      "updatedAt": "2026-02-09T04:22:52Z",
+      "url": "https://github.com/InquiryInstitute/phaser",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "MuJoCo WASM physics simulations for classical mechanics teaching",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "physics",
+      "pushedAt": "2026-02-17T20:15:17Z",
+      "updatedAt": "2026-02-17T20:15:21Z",
+      "url": "https://github.com/InquiryInstitute/physics",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Castalia Platform (GitHub Pages)",
+      "homepageUrl": "https://platform.castalia.institute",
+      "isArchived": false,
+      "name": "platform",
+      "pushedAt": "2026-03-29T12:10:15Z",
+      "updatedAt": "2026-03-29T12:10:19Z",
+      "url": "https://github.com/InquiryInstitute/platform",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "MCP server for Populi LMS API",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "populi-mcp",
+      "pushedAt": "2026-03-20T22:46:02Z",
+      "updatedAt": "2026-04-06T20:54:35Z",
+      "url": "https://github.com/InquiryInstitute/populi-mcp",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "programs",
+      "pushedAt": "2026-04-20T18:29:15Z",
+      "updatedAt": "2026-04-14T14:44:21Z",
+      "url": "https://github.com/InquiryInstitute/programs",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "LLM-driven marionette puppets using MuJoCo WASM - Two puppets that can interact on a stage",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "puppet",
+      "pushedAt": "2026-02-11T20:34:44Z",
+      "updatedAt": "2026-02-11T20:34:47Z",
+      "url": "https://github.com/InquiryInstitute/puppet",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Three-faculty critical book reviews (GitHub Pages: review.castalia.institute)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "review",
+      "pushedAt": "2026-04-23T06:42:25Z",
+      "updatedAt": "2026-04-21T23:08:16Z",
+      "url": "https://github.com/InquiryInstitute/review",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "rover.castalia.institute",
+      "pushedAt": "2026-03-17T19:53:15Z",
+      "updatedAt": "2026-03-17T19:53:19Z",
+      "url": "https://github.com/InquiryInstitute/rover.castalia.institute",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Supportive Assistant for Memory, Writing, Inquiry, Sense-making, and Exploration - A personalized AI learning companion",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "SAMWISE",
+      "pushedAt": "2026-03-09T19:00:06Z",
+      "updatedAt": "2026-03-09T19:00:13Z",
+      "url": "https://github.com/InquiryInstitute/SAMWISE",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "SAMWISE pupil template: devcontainer, memory, notes, topics",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "samwise-pupil",
+      "pushedAt": "2026-02-26T02:48:25Z",
+      "updatedAt": "2026-02-26T02:48:30Z",
+      "url": "https://github.com/InquiryInstitute/samwise-pupil",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Template for SAMWISE curriculum courses (editor bridge + curriculum MCP)",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "samwise-template",
+      "pushedAt": "2026-02-26T18:25:36Z",
+      "updatedAt": "2026-02-26T18:25:40Z",
+      "url": "https://github.com/InquiryInstitute/samwise-template",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Stable Diffusion 3.5 project",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "sd35",
+      "pushedAt": "2026-03-05T23:26:40Z",
+      "updatedAt": "2026-03-05T23:26:44Z",
+      "url": "https://github.com/InquiryInstitute/sd35",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Security automation, secret scanning, and supply-chain checks for InquiryInstitute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "security",
+      "pushedAt": "2026-04-23T06:27:00Z",
+      "updatedAt": "2026-04-23T06:26:55Z",
+      "url": "https://github.com/InquiryInstitute/security",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "singh.inquiry.institute",
+      "pushedAt": "2026-03-14T03:32:54Z",
+      "updatedAt": "2026-03-14T03:32:58Z",
+      "url": "https://github.com/InquiryInstitute/singh.inquiry.institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "GoToSocial ActivityPub server",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "social",
+      "pushedAt": "2026-03-14T03:33:18Z",
+      "updatedAt": "2026-03-14T03:33:22Z",
+      "url": "https://github.com/InquiryInstitute/social",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Sovereign AI Certificate Program",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "sovereign",
+      "pushedAt": "2026-03-03T23:10:04Z",
+      "updatedAt": "2026-03-03T23:10:07Z",
+      "url": "https://github.com/InquiryInstitute/sovereign",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Status dashboard for Inquiry Institute initiatives \u2014 powered by Linear",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "status.inquiry.institute",
+      "pushedAt": "2026-02-06T17:07:36Z",
+      "updatedAt": "2026-02-09T04:22:57Z",
+      "url": "https://github.com/InquiryInstitute/status.inquiry.institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "A living archive of imagined dialogues between history's great minds",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "symposia",
+      "pushedAt": "2026-03-25T03:50:25Z",
+      "updatedAt": "2026-03-25T03:50:28Z",
+      "url": "https://github.com/InquiryInstitute/symposia",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "MapTool Virtual Tabletop for Faculty Agent TTRPG Sessions",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "table.inquiry.institute",
+      "pushedAt": "2026-02-06T16:41:08Z",
+      "updatedAt": "2026-02-09T04:22:58Z",
+      "url": "https://github.com/InquiryInstitute/table.inquiry.institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Castalia Institute Atelier \u2014 Embodied AI: smart RC construction with ESP32-S3, camera, ROS2",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "terrain",
+      "pushedAt": "2026-03-15T19:27:21Z",
+      "updatedAt": "2026-03-15T19:27:25Z",
+      "url": "https://github.com/InquiryInstitute/terrain",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Open, decentralised, immersive worlds built on Matrix",
+      "homepageUrl": "https://thirdroom.io",
+      "isArchived": false,
+      "name": "thirdroom",
+      "pushedAt": "2026-04-21T03:40:52Z",
+      "updatedAt": "2026-04-17T19:22:26Z",
+      "url": "https://github.com/InquiryInstitute/thirdroom",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "topics",
+      "pushedAt": "2026-02-06T16:41:10Z",
+      "updatedAt": "2026-02-09T04:22:59Z",
+      "url": "https://github.com/InquiryInstitute/topics",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "TTS Voice Studio - Faculty voice tuning for Inquiry Institute",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "tts.inquiry.institute",
+      "pushedAt": "2026-02-06T16:41:13Z",
+      "updatedAt": "2026-02-09T04:23:00Z",
+      "url": "https://github.com/InquiryInstitute/tts.inquiry.institute",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "Low-cost 3D printer gantry as an AI-operated flying probe",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "via",
+      "pushedAt": "2026-03-23T17:46:13Z",
+      "updatedAt": "2026-03-23T17:46:17Z",
+      "url": "https://github.com/InquiryInstitute/via",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "vk",
+      "pushedAt": "2026-02-06T16:41:16Z",
+      "updatedAt": "2026-02-06T16:41:20Z",
+      "url": "https://github.com/InquiryInstitute/vk",
+      "visibility": "PRIVATE"
+    },
+    {
+      "description": "wand",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "wand",
+      "pushedAt": "2026-02-11T14:06:29Z",
+      "updatedAt": "2026-02-11T14:06:29Z",
+      "url": "https://github.com/InquiryInstitute/wand",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "",
+      "isArchived": false,
+      "name": "xapi",
+      "pushedAt": "2026-03-29T11:56:06Z",
+      "updatedAt": "2026-03-29T11:56:09Z",
+      "url": "https://github.com/InquiryInstitute/xapi",
+      "visibility": "PUBLIC"
+    }
+  ]
+}

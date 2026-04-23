@@ -1,0 +1,53 @@
+# Refresh inventory/ from `gh repo list` and open a PR when the snapshot changes.
+name: Organization inventory
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: org-inventory
+  cancel-in-progress: true
+
+env:
+  GITHUB_ORG: InquiryInstitute
+  GH_TOKEN: ${{ secrets.ORG_INVENTORY_TOKEN || secrets.GITHUB_TOKEN }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate inventory
+        run: python3 scripts/organization_inventory.py
+
+      - name: Create pull request
+        id: cpr
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: refresh organization inventory"
+          title: "chore: refresh organization inventory"
+          body: |
+            Automated update of `inventory/*` for `${{ env.GITHUB_ORG }}`.
+
+            Review the diff and merge to keep the canonical org snapshot in `main`.
+            If the list looks incomplete, ensure the `ORG_INVENTORY_TOKEN` org secret is set
+            (see `inventory/README.md`).
+
+            _Workflow: `.github/workflows/org-inventory.yml`_
+          branch: bot/organization-inventory
+          delete-branch: true
+          add-paths: |
+            inventory/github-repos.json
+            inventory/repositories.md
+            inventory/known-hosts.txt
+            inventory/known-hosts.md
+
+      - name: Log PR
+        if: steps.cpr.outputs.pull-request-number != ''
+        run: 'echo "Opened PR #${{ steps.cpr.outputs.pull-request-number }}"'

@@ -15,6 +15,8 @@ Please **do not** open a public issue for security-sensitive reports. Use GitHub
 | **Scorecard** `publish_results` | Low | Publishes analysis to GitHub’s integration; ensure org policy allows this. |
 | **Outdated dependencies in workflows** | Medium | Address via Dependabot PRs and org-wide rules. |
 
+The [`inventory/`](inventory/) files are a **read-only** mirror of public GitHub API data (and private repos only to the extent the `ORG_INVENTORY_TOKEN` / workflow token can read them). They must not be hand-edited to add secrets. They do **not** by themselves show every DNS name or public endpoint—only what appears in repository names, descriptions, and homepage fields.
+
 This list is not exhaustive. As you add languages, containers, or infrastructure-as-code, extend scanning (e.g. CodeQL, container scanning, OPA) and this document in the same change.
 
 ## Secure development
