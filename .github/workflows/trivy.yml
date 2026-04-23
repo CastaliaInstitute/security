@@ -3,6 +3,8 @@ name: Trivy
 on:
   push:
     branches: [main, master]
+    paths-ignore:
+      - "inventory/**"
   pull_request:
   workflow_dispatch:
 

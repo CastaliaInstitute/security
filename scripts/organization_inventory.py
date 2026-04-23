@@ -90,8 +90,24 @@ def collect_hosts(repos: list[dict]) -> list[str]:
     return sorted(out, key=str.lower)
 
 
+def _previous_count(OUT: Path) -> int | None:
+    p = OUT / "github-repos.json"
+    if not p.is_file():
+        return None
+    try:
+        prior = json.loads(p.read_text(encoding="utf-8"))
+        m = prior.get("meta") or {}
+        c = m.get("count")
+        if isinstance(c, int) and c > 0:
+            return c
+    except (json.JSONDecodeError, OSError):
+        return None
+    return None
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
+    prev = _previous_count(OUT)
     raw = sh(
         [
             "gh",
@@ -106,6 +122,16 @@ def main() -> int:
     )
     repos: list[dict] = json.loads(raw)
     repos.sort(key=lambda r: (r.get("name") or "").lower())
+    n = len(repos)
+    if prev is not None and n < prev:
+        print(
+            f"Refusing to write inventory: {n} repos is fewer than the previous {prev}. "
+            "The GitHub token likely cannot see all org repositories. "
+            "Set the organization secret ORG_INVENTORY_TOKEN to a PAT with org repo read, "
+            "or run with `gh auth` locally.",
+            file=sys.stderr,
+        )
+        return 1
 
     meta = {
         "organization": ORG,

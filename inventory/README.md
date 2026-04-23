@@ -1,6 +1,6 @@
 # Organization inventory (generated)
 
-Files in this directory are **machine- and human-readable snapshots** of the `InquiryInstitute` GitHub organization. They are updated by [`.github/workflows/org-inventory.yml`](../.github/workflows/org-inventory.yml) (weekly and on demand) or by running `python3 scripts/organization_inventory.py` locally with `gh` authenticated.
+Files in this directory are **machine- and human-readable snapshots** of the `InquiryInstitute` GitHub organization. They are updated by [`.github/workflows/org-inventory.yml`](../.github/workflows/org-inventory.yml) (weekly and on demand), which **commits to `main`**, or by running `python3 scripts/organization_inventory.py` locally with `gh` authenticated.
 
 | File | Contents |
 |------|----------|

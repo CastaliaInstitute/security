@@ -26,7 +26,7 @@ Central place for **security automation** and **supply-chain checks** for the [I
 | [OpenSSF Scorecard](.github/workflows/scorecard.yml) | Weekly and on push: repository security posture; uploads SARIF to the Security tab. |
 | [Trivy](.github/workflows/trivy.yml) | Filesystem scan for misconfigurations and embedded secrets; SARIF upload on the default branch where applicable. |
 | [Dependabot](.github/dependabot.yml) | Weekly grouped updates for GitHub Actions dependencies. |
-| [Organization inventory](.github/workflows/org-inventory.yml) | Weekly: runs [`scripts/organization_inventory.py`](scripts/organization_inventory.py) and opens a PR to refresh [`inventory/`](inventory/) (all org repos + hostnames from metadata). |
+| [Organization inventory](.github/workflows/org-inventory.yml) | Weekly: runs [`scripts/organization_inventory.py`](scripts/organization_inventory.py) and **commits** updates to [`inventory/`](inventory/) when the org snapshot changes (Gitleaks/Trivy/Scorecard skip `inventory/**`-only pushes). |
 
 **Fork note:** Dependency review is limited for PRs that originate from forks; the workflow is skipped when the head repository is not this repository so runs do not fail for token-only limitations.
 
