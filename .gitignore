@@ -1,0 +1,32 @@
+# Secrets and credentials — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+!*.key.png
+id_rsa
+id_ed25519
+credentials.json
+token.json
+.aws/credentials
+.gnupg/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Logs and local artifacts
+*.log
+npm-debug.log*
+dist/
+build/
+coverage/
+.trivy/

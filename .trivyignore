@@ -1,0 +1,1 @@
+# Add path patterns to exclude from Trivy FS scans (document each exception in a PR).

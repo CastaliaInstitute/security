@@ -1,0 +1,11 @@
+# Gitleaks configuration: scan repository history and working tree.
+# Add narrow allowlist entries only when a false positive is documented in a PR.
+title = "InquiryInstitute security repository"
+minVersion = "8.0.0"
+
+[extend]
+useDefault = true
+
+# Example: allowlist a non-secret test fixture by path (uncomment and adjust if needed)
+# [[allowlists]]
+# paths = ['''^testdata/''']

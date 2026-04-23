@@ -1,0 +1,27 @@
+# Compares dependency manifests on pull requests; flags known vulnerabilities
+# in newly introduced or changed packages (requires GitHub dependency graph + Dependabot data).
+name: Dependency review
+on: [pull_request]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: dep-review-${{ github.repository }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  dependency-review:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run dependency review
+        uses: actions/dependency-review-action@v4
+        with:
+          comment-summary-in-pr: on-failure
+          fail-on-severity: moderate
+          # Allow merge when a vulnerability has no available fix
+          # deny-licenses: LGPL-2.0, AGPL-3.0  # uncomment to block PRs on license policy
